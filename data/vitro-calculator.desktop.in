@@ -1,0 +1,15 @@
+[Desktop Entry]
+Type=Application
+Name=Calculator
+@NAMES@
+Comment=Calculate, convert units and currencies, and work with bits
+Comment[es]=Calcula, convierte unidades y monedas, y trabaja con bits
+Comment[pt]=Faça contas, converta unidades e moedas, e trabalhe com bits
+Comment[pt_BR]=Faça contas, converta unidades e moedas, e trabalhe com bits
+Exec=@CMAKE_INSTALL_FULL_BINDIR@/vitro-calculator
+Icon=@APP_ID@
+Terminal=false
+StartupNotify=true
+StartupWMClass=vitro-calculator
+Categories=Qt;KDE;Utility;Calculator;
+Keywords=calculator;calculadora;calculatrice;calc;math;scientific;programmer;converter;currency;units;contas;científica;conversor;moedas;unidades;

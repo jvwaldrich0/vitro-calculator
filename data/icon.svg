@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128">
+  <defs>
+    <linearGradient id="body" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3f3f46"/><stop offset="1" stop-color="#1c1c1f"/></linearGradient>
+    <linearGradient id="edge" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".34"/><stop offset=".5" stop-color="#fff" stop-opacity=".06"/><stop offset="1" stop-color="#fff" stop-opacity=".1"/></linearGradient>
+    <linearGradient id="blue" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3ea2ff"/><stop offset="1" stop-color="#0a74f0"/></linearGradient>
+  </defs>
+  <rect x="8" y="8" width="112" height="112" rx="27" fill="url(#body)"/>
+  <rect x="8.75" y="8.75" width="110.500" height="110.500" rx="26.250" fill="none" stroke="url(#edge)" stroke-width="1.500"/>
+  <rect x="25" y="25" width="78" height="22" rx="11" fill="#0d0d0f"/>
+  <rect x="74" y="32" width="20" height="8" rx="4" fill="#f5f5f7"/>
+  <g fill="#f5f5f7"><circle cx="35" cy="66" r="9.500"/><circle cx="61" cy="66" r="9.500"/><circle cx="35" cy="93" r="9.500"/><circle cx="61" cy="93" r="9.500"/></g>
+  <rect x="80" y="56" width="23" height="47" rx="11.500" fill="url(#blue)"/>
+  <g stroke="#fff" stroke-width="3.400" stroke-linecap="round"><path d="M87 68h9M91.500 63.500v9M87 88h9M87 94h9"/></g>
+</svg>
