@@ -10,7 +10,7 @@
 ![Qt 6](https://img.shields.io/badge/Qt-6-41CD52?logo=qt&logoColor=white)
 [![GPL-3.0-or-later](https://img.shields.io/badge/license-GPL--3.0--or--later-green)](LICENSE)
 
-<img src="docs/dark.webp" alt="The basic, scientific, programmer and converter calculators in dark glass" width="860">
+<a href="docs/demo.mp4"><img src="docs/demo.webp" alt="21-second tour: the result appears while you type, the scientific, programmer and converter modes, an exact chain with the history, and the dark and light glass" width="100%"></a>
 
 </div>
 
@@ -25,6 +25,7 @@ Made to sit next to [Vitro](https://github.com/jvwaldrich0/vitro) and [Dynamic I
 - **Any keyboard**: the point and the comma both write your decimal separator, and pasted numbers are understood in either format.
 
 <div align="center">
+<img src="docs/dark.webp" alt="The basic, scientific, programmer and converter calculators in dark glass" width="860">
 <img src="docs/light.webp" alt="The same calculators in light glass" width="860">
 </div>
 
